@@ -1,0 +1,210 @@
+<!-- <div class="pivot-container">
+  <table
+    border="1"
+    style="
+      width: 100%;
+      border-collapse: collapse;
+      font-family: sans-serif;
+      text-align: left;
+    "
+  >
+    <thead style="background-color: #f3f5f8; color: #4e566d">
+      <tr>
+        <th rowspan="2" style="padding: 10px">DEAL OWNER</th>
+        <th rowspan="2" style="padding: 10px">DEAL NAME</th>
+        <th colspan="2" style="padding: 10px; text-align: center">MEASURES</th>
+      </tr>
+      <tr>
+        <th style="padding: 10px">(SUM) PREMIUM</th>
+        <th style="padding: 10px">(SUM) REVENUE</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td rowspan="3" style="padding: 10px">Kristy Balzan</td>
+        <td style="padding: 10px">damstra merge ideagen</td>
+        <td style="padding: 10px; color: #007c92; font-weight: bold">
+          A$150,000.00
+        </td>
+        <td style="padding: 10px; color: #007c92; font-weight: bold">
+          A$37,500.00
+        </td>
+      </tr>
+      <tr>
+        <td style="padding: 10px">emergence insurance brokers</td>
+        <td style="padding: 10px; color: #007c92; font-weight: bold">
+          A$106,000.00
+        </td>
+        <td style="padding: 10px; color: #007c92; font-weight: bold">
+          A$26,500.00
+        </td>
+      </tr>
+      <tr>
+        <td style="padding: 10px">uaa</td>
+        <td style="padding: 10px; color: #007c92; font-weight: bold">
+          A$480,000.00
+        </td>
+        <td style="padding: 10px; color: #007c92; font-weight: bold">
+          A$120,000.00
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div> -->
+
+<!-- <div class="kbf-ag-grid-wrapper">
+  <ag-grid-angular
+    style="width: 100%; height: 100%"
+    class="ag-theme-alpine"
+    [rowData]="rowData"
+    [columnDefs]="colDefs"
+    [defaultColDef]="defaultColDef"
+  >
+  </ag-grid-angular>
+</div> -->
+
+<!-- <div class="kbf-ag-grid-wrapper">
+  <ag-grid-angular
+    style="width: 100%; height: 100%"
+    class="ag-theme-alpine"
+    [rowData]="rowData"
+    [columnDefs]="colDefs"
+    [defaultColDef]="defaultColDef"
+    [pivotMode]="true"
+    [sideBar]="true"
+  >
+  </ag-grid-angular>
+</div> -->
+
+<!-- <div
+  class="kbf-filter-container"
+  style="margin-bottom: 12px; display: flex; align-items: center; gap: 10px"
+>
+  <label
+    style="
+      font-family: Arial, sans-serif;
+      font-weight: bold;
+      font-size: 14px;
+      color: #333;
+    "
+    >Filter by Stage:
+  </label>
+  <select
+    (change)="onStageChange($event)"
+    style="
+      padding: 6px 12px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    "
+  >
+    <option value="All">-- All Target Stages --</option>
+    <option value="Generate Quote">Generate Quote</option>
+    <option value="Fine-tuning Solution">Fine-tuning Solution</option>
+    <option value="Solution Presentation">Solution Presentation</option>
+    <option value="Final Presentation - await decision">
+      Final Presentation - await decision
+    </option>
+  </select>
+</div>
+
+<div class="kbf-ag-grid-wrapper">
+  <ag-grid-angular
+    style="width: 100%; height: 100%"
+    class="ag-theme-alpine"
+    [rowData]="rowData"
+    [columnDefs]="colDefs"
+    [defaultColDef]="defaultColDef"
+    [autoGroupColumnDef]="autoGroupColumnDef"
+    [groupDefaultExpanded]="-1"
+    [suppressAggFuncInHeader]="true"
+    [groupIncludeTotalFooter]="true"
+    [sideBar]="true"
+  >
+  </ag-grid-angular>
+</div> -->
+
+<!-- <div class="kbf-ag-grid-wrapper">
+  <div style="margin-bottom: 10px; text-align: right">
+    <button
+      (click)="exportToExcel()"
+      style="
+        padding: 8px 16px;
+        background-color: #f25c00;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        font-weight: bold;
+      "
+    >
+      Export to Excel
+    </button>
+  </div>
+
+  <ag-grid-angular
+    style="width: 100%; height: calc(100% - 45px)"
+    class="ag-theme-alpine"
+    [rowData]="rowData"
+    [columnDefs]="colDefs"
+    [defaultColDef]="defaultColDef"
+    [pivotMode]="true"
+    [sideBar]="true"
+    (gridReady)="onGridReady($event)"
+  >
+  </ag-grid-angular>
+</div> -->
+<div class="kbf-table-title">
+  {{ tableTitle }}
+</div>
+<div
+  *ngIf="reportType === 'Premium'"
+  class="kbf-filter-container"
+  style="margin-bottom: 12px; display: flex; align-items: center; gap: 10px"
+>
+  <label
+    style="
+      font-family: Arial, sans-serif;
+      font-weight: bold;
+      font-size: 14px;
+      color: #333;
+    "
+    >Filter by Stage:
+  </label>
+  <select
+    (change)="onStageChange($event)"
+    style="
+      padding: 6px 12px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    "
+  >
+    <option value="All">-- All Target Stages --</option>
+    <option value="Generate Quote">Generate Quote</option>
+    <option value="Fine-tuning Solution">Fine-tuning Solution</option>
+    <option value="Solution Presentation">Solution Presentation</option>
+    <option value="Final Presentation - await decision">
+      Final Presentation - await decision
+    </option>
+  </select>
+</div>
+
+<div class="kbf-ag-grid-wrapper">
+  <ag-grid-angular
+    style="width: 100%; height: 100%"
+    class="ag-theme-alpine"
+    [rowData]="rowData"
+    [columnDefs]="colDefs"
+    [defaultColDef]="defaultColDef"
+    [autoGroupColumnDef]="autoGroupColumnDef"
+    [groupDefaultExpanded]="-1"
+    [suppressAggFuncInHeader]="true"
+    [groupIncludeTotalFooter]="true"
+    [sideBar]="true"
+    [pivotMode]="isPivotMode"
+    [pivotRowTotals]="'after'"
+    [localeText]="{ grandTotal: 'Report Total' }"
+  >
+  </ag-grid-angular>
+</div>
